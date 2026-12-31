@@ -15,6 +15,7 @@ public class VoidTunesMusic {
     public static GameMusic DarkMagma;
     public static GameMusic UnforgivingCold;
     public static GameMusic ShiftingBeneath;
+    public static GameMusic FathomlessVines;
 
     public static void load() {
         // Dark Magma (Forest deep cave incursion)
@@ -40,6 +41,14 @@ public class VoidTunesMusic {
                 new Color(0.5f, 0.1f, 0.6f, 1f),
                 new LocalMessage("itemtooltip", "fromvoidtunesost"));
         BiomeRegistry.DESERT_DEEP_CAVE_INCURSION = BiomeRegistry.registerBiome("voidtunes_desertdeepcave", new VoidTunesDesertIncursionBiome(), false);
+
+        // Fathomless Vines (Swamp deep cave incursion)
+        FathomlessVines = MusicRegistry.registerMusic("fathomlessvines", "music/fathomlessvines",
+                new StaticMessage("Fathomless Vines"),
+                new Color(0.1f, 0.1f, 0.1f, 1f),
+                new Color(0.5f, 0.1f, 0.6f, 1f),
+                new LocalMessage("itemtooltip", "fromvoidtunesost"));
+        BiomeRegistry.SWAMP_DEEP_CAVE_INCURSION = BiomeRegistry.registerBiome("voidtunes_swampdeepcave", new VoidTunesSwampIncursionBiome(), false);
     }
 
     public static class Vinyls {
@@ -49,6 +58,7 @@ public class VoidTunesMusic {
             ItemRegistry.registerItem("vinyl_darkmagma", new VinylItem(DarkMagma), 50, true);
             ItemRegistry.registerItem("vinyl_unforgivingcold", new VinylItem(UnforgivingCold), 50, true);
             ItemRegistry.registerItem("vinyl_shiftingbeneath", new VinylItem(ShiftingBeneath), 50, true);
+            ItemRegistry.registerItem("vinyl_fathomlessvines", new VinylItem(FathomlessVines), 50, true);
         }
     }
 }

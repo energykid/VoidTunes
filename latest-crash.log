@@ -1,7 +1,7 @@
 --- Necesse crash log ---
-Generated on: 2026-12-29 11h13m50s
-At /home/cassidy/IdeaProjects/Wildcard/latest-crash.log
-Game state: MainGame
+Generated on: 2026-12-30 01h36m49s
+At /home/cassidy/IdeaProjects/VoidTunes/latest-crash.log
+Game state: Start client crash
 Game version: 1.4.1
 Game language: en
 Platform build: 27470417
@@ -10,27 +10,17 @@ Authentication: 76561198087090734
 Launch parameters: -dev "-mod "build/jar/""
 Found 2 loaded mods:
 	dianchia.increasedstacksize, v2.1.1 - Increased Stack Size (2827931647)
-	fair.examplemod, v1.0 - Example Mod
+	ennway.voidtunes, v1.0 - Void Tunes
 Found 0 not enabled mods:
 
 Exceptions:
-java.lang.ArithmeticException: / by zero
-	at java.base/java.lang.Math.floorMod(Math.java:1645)
-	at necesse.engine.MusicList.getExpectedMusicPlaying(MusicList.java:58)
-	at necesse.engine.PlayingMusicManager.tick(PlayingMusicManager.java:36)
-	at necesse.engine.sound.SoundManager.postGameTick(SoundManager.java:321)
-	at necesse.engine.platforms.sharedOnPC.sound.LWJGLSoundManager.postGameTick(LWJGLSoundManager.java:185)
-	at necesse.engine.gameLoop.ClientGameLoop.lambda$update$8(ClientGameLoop.java:100)
-	at necesse.engine.gameLoop.tickManager.PerformanceTimerManager.recordPerformance(PerformanceTimerManager.java:113)
-	at necesse.engine.gameLoop.tickManager.Performance.record(Performance.java:10)
-	at necesse.engine.gameLoop.ClientGameLoop.lambda$update$9(ClientGameLoop.java:99)
-	at necesse.engine.gameLoop.tickManager.PerformanceTimerManager.recordPerformance(PerformanceTimerManager.java:113)
-	at necesse.engine.gameLoop.tickManager.Performance.record(Performance.java:10)
-	at necesse.engine.gameLoop.ClientGameLoop.update(ClientGameLoop.java:88)
-	at necesse.engine.gameLoop.tickManager.TickManager.tickLogic(TickManager.java:98)
-	at necesse.engine.gameLoop.GameLoop.runMainGameLoop(GameLoop.java:24)
-	at necesse.engine.loading.ClientLoader.startGame(ClientLoader.java:389)
-	at necesse.StartPlatformClient.start(StartPlatformClient.java:15)
+java.lang.NullPointerException: Cannot read field "trackName" because "this.music" is null
+	at necesse.inventory.item.miscItem.VinylItem.getNewLocalization(VinylItem.java:38)
+	at necesse.engine.registries.ItemRegistry.onRegistryClose(ItemRegistry.java:1767)
+	at necesse.engine.registries.GameRegistry.closeRegistry(GameRegistry.java:94)
+	at necesse.engine.GlobalData.loadAll(GlobalData.java:347)
+	at necesse.engine.loading.ClientLoader.loadGame(ClientLoader.java:165)
+	at necesse.StartPlatformClient.start(StartPlatformClient.java:14)
 	at StartSteamClient.main(StartSteamClient.java:6)
 
 Username: cassidy
@@ -38,7 +28,7 @@ OS: GNU/Linux Linux Mint 22.3 (Zena) build 7.0.0-44-generic
 OS arch: amd64
 CPU: AMD Ryzen 5 5600X 6-Core Processor
 Memory total: 16.67 GB
-Memory used: 11.94 GB
+Memory used: 10.67 GB
 Java path: /home/cassidy/.jdks/temurin-26.0.2.1
 Java version: 26.0.2.1
 JVM arguments:
@@ -56,10 +46,10 @@ JVM arguments:
 	-Duser.variant
 LWJGL version: 3.4.1+2
 AppData path: /home/cassidy/.config/Necesse/
-Working dir: /home/cassidy/IdeaProjects/Wildcard
+Working dir: /home/cassidy/IdeaProjects/VoidTunes
 Natives path: /tmp/lwjgl_cassidy/3.4.1+2/x64
 JVM memory max: 4.29 GB
-JVM memory used: 1.26 GB / 2.75 GB (45.95%)
+JVM memory used: 470.41 MB / 1.71 GB (27.49%)
 
 Graphics card: NVIDIA Corporation, NVIDIA GeForce RTX 3060/PCIe/SSE2
 OpenGL version: 4.6.0 NVIDIA 620.73.04
@@ -67,26 +57,6 @@ Found 1 displays:
 	LEN T2254pC (LEN, 60CC)
 FBO: GL30
 
-Running server: Yes
-Server network: LOCAL
-Server network in: 1.25 kB/s (53), Total: 6.24 kB (53)
-Server network out: 10.82 kB/s (98), Total: 54.12 kB (98)
-Server save name: /home/cassidy/.config/Necesse/saves/worlds/World of Purple.zip
-Server world time: 95, day 0
-Server game time: 95622
-Server local time: 185
-Server ticks: 39
-Players online: 1
-	Slot 0: TESTWAY at surface
-Loaded levels: 1
-	surface, Size: 0x0, Biome: unknown, Entities: 130, Mobs: 57, Projectiles: 0, Pickups: 0
+Running server: No
 
-Running client: Yes
-Client network: LOCAL
-Client network in: 10.82 kB/s (98), Total: 54.12 kB (98)
-Client network out: 1.25 kB/s (53), Total: 6.24 kB (53)
-Client world time: 95, day 0
-Client game time: 95834
-Client local time: 1797
-Client slot: 0/1
-Client level: surface, Size: 0x0, Biome: unknown, Entities: 47, Mobs: 34, Projectiles: 0, Pickups: 0
+Running client: No
