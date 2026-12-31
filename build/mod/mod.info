@@ -1,7 +1,7 @@
 {
 	id = ennway.voidtunes,
 	name = Void Tunes,
-	version = 1.0,
+	version = 1.0.5,
 	gameVersion = 1.4.1,
 	author = ENNWAY!,
 	description = Adds new custom music to the corrupted incursions.,

@@ -4,6 +4,7 @@ import necesse.engine.AbstractMusicList;
 import necesse.engine.MusicList;
 import necesse.engine.sound.GameMusic;
 import necesse.entity.mobs.PlayerMob;
+import necesse.entity.mobs.hostile.bosses.CorruptedCryoQueenMob;
 import necesse.level.maps.Level;
 import necesse.level.maps.biomes.incursions.SwampDeepCaveBiome;
 import voidtunes.loaders.VoidTunesMusic;
